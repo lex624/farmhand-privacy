@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FarmHand Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --fg: #0a0a0a; --muted: #71717a; --border: #e5e5e5; --accent: #16a34a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0a0a0a; --fg: #fafafa; --muted: #a1a1aa; --border: #262626; --accent: #4ade80; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
+  h1 { font-size: 1.75rem; margin-bottom: 4px; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 32px; }
+  h2 { font-size: 1.15rem; margin-top: 36px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); }
+  h3 { font-size: 1rem; margin-top: 20px; }
+  p, li { color: var(--fg); }
+  ul { padding-left: 22px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  code { background: rgba(128,128,128,0.15); padding: 1px 6px; border-radius: 4px; font-size: 0.9em; }
+  .contact { font-weight: 600; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>FarmHand Privacy Policy</h1>
+<div class="updated">Last updated: 10 July 2026</div>
+
+<p>This policy explains what data FarmHand ("the app") collects, why, and how it's
+handled. FarmHand is built offline-first: your farm records live on your device
+first, and sync to a backend only to back them up and share them across your
+own devices.</p>
+
+<h2>1. Who this applies to</h2>
+<p>This policy covers the FarmHand mobile app (Android, and iOS where available).
+It does not cover third-party services you choose to contact through the app
+(e.g. tapping a listed vet's phone number, WhatsApp, or an external PayPal
+donation link — those are governed by that service's own policy).</p>
+
+<h2>2. Data we collect</h2>
+
+<h3>Account data</h3>
+<ul>
+  <li>Email address or phone number, used to create and sign in to your account.</li>
+  <li>This is handled by our backend's authentication service (Supabase Auth,
+      self-hosted by us — not a third-party analytics vendor).</li>
+</ul>
+
+<h3>Farm records you create</h3>
+<ul>
+  <li>Animal, crop, task, inventory, and equipment records you enter.</li>
+  <li>Photos/documents you attach to those records.</li>
+  <li>Activity logs (feeding, treatments, harvests, etc.) you log.</li>
+  <li>Location data, <strong>only when you explicitly attach it</strong> to a
+      farm/field/equipment record (e.g. tagging a field's GPS position or an
+      equipment location) — the app does not track your location in the
+      background.</li>
+</ul>
+
+<h3>Device permissions and what they're for</h3>
+<table>
+  <tr><th>Permission</th><th>Used for</th></tr>
+  <tr><td>Camera</td><td>Taking photos of animals/crops/equipment; camera video during mesh video calls</td></tr>
+  <tr><td>Microphone</td><td>Voice/video calls over the mesh feature; voice-note attachments</td></tr>
+  <tr><td>Bluetooth / Nearby Wi-Fi / NFC</td><td>The offline "Mesh comms" feature — direct phone-to-phone messaging and calls with no internet required — and NFC tag scanning for equipment/animal tagging</td></tr>
+  <tr><td>Location (fine/coarse)</td><td>Tagging a farm record with a GPS position, only when you choose to</td></tr>
+  <tr><td>Notifications</td><td>Local reminders (tasks due, vaccinations due, low stock)</td></tr>
+</table>
+
+<h3>What we do <strong>not</strong> collect</h3>
+<ul>
+  <li>We do not use third-party advertising SDKs.</li>
+  <li>We do not use third-party analytics or crash-tracking SDKs.</li>
+  <li>We do not sell or share your data with data brokers or advertisers.</li>
+</ul>
+
+<h2>3. How your data is stored and synced</h2>
+<ul>
+  <li><strong>Local-first:</strong> your data is stored on your device (in a local
+      database) so the app works fully offline. Every action you take is
+      available immediately, online or off.</li>
+  <li><strong>Sync:</strong> when your device has connectivity, your data syncs to
+      our backend (a self-hosted Supabase instance we operate) so it's backed
+      up and available across your own devices, and so other members of your
+      farm (if you've added any) can see shared records.</li>
+  <li><strong>Mesh comms:</strong> the offline "Mesh comms" feature (chat and calls
+      between nearby phones over Bluetooth/Wi-Fi) is <strong>end-to-end
+      encrypted</strong> and does not route through our backend or any
+      third-party server — it goes directly device-to-device.</li>
+</ul>
+
+<h2>4. Who can see your data</h2>
+<ul>
+  <li>Farm records are visible only to members of your farm (accounts you've
+      explicitly added), enforced by database-level access rules.</li>
+  <li>We (the developers) can access backend data only as needed to operate,
+      maintain, and troubleshoot the service — not for any other purpose.</li>
+  <li>We do not share your data with third parties for their own marketing or
+      advertising purposes.</li>
+</ul>
+
+<h2>5. Data retention and deletion</h2>
+<ul>
+  <li>Your data is retained for as long as your account is active.</li>
+  <li>You can export your farm data (CSV) from within the app's Settings.</li>
+  <li>You can request deletion of your account and all associated data by
+      contacting us (see §7). We will delete your data within 30 days of a
+      verified request, except where retention is required by law.</li>
+</ul>
+
+<h2>6. Children's privacy</h2>
+<p>FarmHand is not directed at children under 13 (or the relevant minimum age in
+your jurisdiction), and we do not knowingly collect data from children.</p>
+
+<h2>7. Contact</h2>
+<p>Questions about this policy or a data request:<br>
+<span class="contact">mistyaddai@gmail.com</span></p>
+
+<h2>8. Changes to this policy</h2>
+<p>If we make material changes to this policy, we'll update the "Last updated"
+date above and, for significant changes, notify users in-app.</p>
+
+<footer>FarmHand — offline-first farm management</footer>
+
+</div>
+</body>
+</html>
